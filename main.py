@@ -2,7 +2,7 @@ from pathlib import Path
 
 PARTS = [
     "Tell my tabs I loved them. ",
-    "All 47. Even the one playing music I couldn't find.",
+    "All 47. Even the one playing music I never found.",
 ]
 
 
